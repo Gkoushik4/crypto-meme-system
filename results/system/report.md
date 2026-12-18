@@ -1,5 +1,5 @@
 # 🧭 Crypto & Meme System — live practice
-*Started 2026-10-21 10:03 UTC · updated 2026-12-18 01:31 UTC · pretend money*
+*Started 2026-10-21 10:03 UTC · updated 2026-12-18 01:36 UTC · pretend money*
 
 - **Safe side (85%):** $83.69 (started $85) · **Moonshot side (15%):** $3.96 (started $15)
 - Open positions: 0
@@ -15,8 +15,8 @@
 | 💱 forex/bonds | 0 | 0 | +0.00 | 0 |
 
 ## Why trades were skipped (top 12)
-- new meme: Enough money in the pool: 64304
-- new meme: Graduated: 41344
+- new meme: Enough money in the pool: 64308
+- new meme: Graduated: 41346
 - new meme: New (present-day): 9104
 - new meme: Busy: 2440
 - new meme: Attention growing: 1747
