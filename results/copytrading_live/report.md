@@ -1,5 +1,5 @@
 # Crypto copy-trading — LIVE practice (pretend money)
-*Started 2026-10-21 04:27 UTC · updated 2026-12-24 09:54 UTC*
+*Started 2026-10-21 04:27 UTC · updated 2026-12-24 09:55 UTC*
 
 | version | account | closed trades | wins | losses | win % | avg win | avg loss | open now |
 |---|---|---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | 3 + trade check | 85.07 | 2 | 1 | 1 | 50% | +1.14R | -1.05R | 0 |
 | 4 + really-good while paused | 85.07 | 2 | 1 | 1 | 50% | +1.14R | -1.05R | 0 |
 | 5 Copy every trade + scale out | 81.48 | 40 | 18 | 22 | 45% | +1.09R | -1.08R | 0 |
-| 6 Copy every trade + stop-and-reverse | 88.33 | 60 | 19 | 41 | 32% | +2.18R | -0.86R | 1 |
+| 6 Copy every trade + stop-and-reverse | 87.42 | 61 | 19 | 42 | 31% | +2.18R | -0.86R | 0 |
 | 7 REGIME (adapts to the market) | 84.6 | 19 | 9 | 10 | 47% | +1.36R | -1.02R | 0 |
 
 ## Team changes
