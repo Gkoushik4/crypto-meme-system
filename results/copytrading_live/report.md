@@ -1,5 +1,5 @@
 # Crypto copy-trading — LIVE practice (pretend money)
-*Started 2026-10-21 04:27 UTC · updated 2026-12-31 09:19 UTC*
+*Started 2026-10-21 04:27 UTC · updated 2026-12-31 09:20 UTC*
 
 | version | account | closed trades | wins | losses | win % | avg win | avg loss | open now |
 |---|---|---|---|---|---|---|---|---|
@@ -17,3 +17,4 @@
 - 2026-10-30 20:56 0x246f…574c (bench) is in a bad period (down -11% on copied trades) → watch-only
 - 2026-12-16 14:20 0xac5c…7866 is in a bad period (down -11% on copied trades) → watch-only
 - 2026-12-16 14:20 0xa844…e802 (bench) stands in for 0xac5c…7866
+- 2026-12-31 09:20 No active bench trader to stand in for 0xac5c…7866
